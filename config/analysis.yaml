@@ -1,0 +1,55 @@
+# Analysis config (Phase 0.3 reproducibility lock). Every analysis notebook reads this file.
+seed: 467
+anchor_year: 2022
+paths:
+  final: processed_data/final/county_digital_divide.parquet
+  final_geo: processed_data/final/county_digital_divide_geo.parquet
+  analysis_base: processed_data/analysis/analysis_base.parquet
+  analysis_dir: processed_data/analysis
+  outputs: outputs
+targets:
+  regression: adoption_rate          # = acs_broadband_rate (ACS B28002, continuous; decision 2026-11-21)
+  regression_alt: broadband_gap      # fcc_avail_25_3 - adoption_rate
+  classification: priority_intervention
+priority_rule:                        # worst quartile on BOTH vulnerability and adoption
+  svi_col: svi_overall
+  svi_quantile: 0.75                  # svi_overall >= its 75th percentile
+  adoption_col: adoption_rate
+  adoption_quantile: 0.25             # adoption_rate <= its 25th percentile
+features:
+  svi: [svi_overall, svi_socioeconomic, svi_household, svi_minority, svi_housing_transport]
+  demographic: [log_median_income, acs_bachelors_plus, acs_disability_rate, acs_age65_plus,
+                acs_renter_rate, acs_white_nh, acs_black_nh, acs_hispanic]
+  rurality: [rucc_code, log_pop_density]
+  infrastructure: [fcc_avail_25_3, fcc_avail_100_20, fcc_fiber_share, fcc_provider_count, technology_mix]
+  performance: [ookla_dl_mbps, ookla_ul_mbps, ookla_lat_ms]
+never_features:                       # leak the target or duplicate it
+  [adoption_rate, acs_broadband_rate, acs_wired_rate, acs_cellular_only_rate, acs_no_internet_rate,
+   acs_no_computer_rate, svi_pct_no_internet, broadband_gap, priority_intervention, affordability_index,
+   broadband_gap_wired, affordable_price_2pct]
+flags: [acs_high_moe, ookla_low_sample, usage_gt_avail_flag, fcc_missing, ms_missing]
+cv:
+  spatial_folds: 5                    # k-means on county lat/lon -> 5 spatial blocks
+  state_held_out: true                # one fold per state (51)
+  inner_folds: 3                      # nested CV inner loop
+preprocessing:                        # steps applied before the analysis (guideline 0.3)
+  log10:                              # new column: source column (06a)
+    log_median_income: acs_median_income
+    log_pop_density: pop_density      # pop_density = acs_pop / land_km2 (land area only)
+  clustering:                         # Phase 2 (07)
+    impute: median                    # median of the county's own stratum
+    impute_stratum: rucc_class
+    imputed_flag: imputed             # True where any clustering feature was filled
+    scale: zscore                     # (x - mean) / population SD, every feature
+search_space:                         # hyperparameter search space (guideline 0.3, 3.4), used by 08
+  lgbm:
+    n_iter: 15                        # random-search candidates per tuning run
+    fixed: {n_estimators: 400, subsample: 0.8, subsample_freq: 1}
+    params:                           # {choice: list} or {scipy.stats distribution: its arguments}
+      num_leaves: {choice: [7, 15, 31, 63]}
+      max_depth: {choice: [3, 5, 8, -1]}
+      learning_rate: {choice: [0.02, 0.03, 0.05, 0.08]}
+      min_child_samples: {randint: [10, 60]}
+      reg_alpha: {loguniform: [0.001, 10]}
+      reg_lambda: {loguniform: [0.001, 30]}
+      colsample_bytree: {uniform: [0.5, 0.5]}   # loc, scale: 0.5 to 1.0

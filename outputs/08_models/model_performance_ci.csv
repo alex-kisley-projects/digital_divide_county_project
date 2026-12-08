@@ -1,0 +1,42 @@
+model,task,cv_protocol,metric,estimate,ci_low,ci_high
+income_only,adoption_rate,spatial_block,r2,0.5057402451364422,0.4540828931874852,0.5517112150735604
+income_only,adoption_rate,spatial_block,spearman,0.739768548692688,0.6866085984763957,0.7820063393246924
+income_only,adoption_rate,spatial_block,gap_capture_top10,0.13474480562258284,0.11259447895109102,0.1797543099488505
+income_only,adoption_rate,spatial_block,gap_capture_hh_top10,0.36306827258114965,0.3155553073365482,0.4101856179355424
+fraclogit,adoption_rate,spatial_block,r2,0.5663687957193146,0.4662055089568735,0.6341547979510561
+fraclogit,adoption_rate,spatial_block,spearman,0.7863511541209004,0.7277903179259908,0.8310258842095067
+fraclogit,adoption_rate,spatial_block,gap_capture_top10,0.13099671180569314,0.10655257244559266,0.15727614996331377
+fraclogit,adoption_rate,spatial_block,gap_capture_hh_top10,0.34463328983842645,0.30649738556610395,0.3913327087879469
+ols,adoption_rate,spatial_block,r2,0.5951339559506746,0.5226540877764446,0.6446129011065257
+ols,adoption_rate,spatial_block,spearman,0.7946225174725372,0.7511702667707284,0.8304623841120073
+ols,adoption_rate,spatial_block,gap_capture_top10,0.12823641829251606,0.1062363047542228,0.15659813698334576
+ols,adoption_rate,spatial_block,gap_capture_hh_top10,0.3533964230899488,0.3237989430383081,0.3980473823176601
+random_forest,adoption_rate,spatial_block,r2,0.6244600836392176,0.5813137778364961,0.6573844522487108
+random_forest,adoption_rate,spatial_block,spearman,0.8075407511863886,0.7677969531848737,0.8403991813215721
+random_forest,adoption_rate,spatial_block,gap_capture_top10,0.129159211788914,0.10391388734464774,0.15943013972563835
+random_forest,adoption_rate,spatial_block,gap_capture_hh_top10,0.3838228989657323,0.3469153967959811,0.422136154925761
+lgbm_tuned,adoption_rate,spatial_block,r2,0.6292385971712715,0.5838315119099182,0.6633293436690401
+lgbm_tuned,adoption_rate,spatial_block,spearman,0.810335613304936,0.7726078404869845,0.842141592014796
+lgbm_tuned,adoption_rate,spatial_block,gap_capture_top10,0.13095112562380135,0.10325742186135607,0.15674294267337377
+lgbm_tuned,adoption_rate,spatial_block,gap_capture_hh_top10,0.38196498288484493,0.3436319724421939,0.42433735071254686
+income_only,priority_intervention,spatial_block,auc_roc,0.89265806414897,0.847360007379507,0.9332396644462093
+income_only,priority_intervention,spatial_block,pr_auc,0.5438225546176849,0.4107911947850902,0.6552942586916044
+income_only,priority_intervention,spatial_block,priority_capture_top10,0.47956403269754766,0.3932972956131605,0.6251071289442928
+logistic,priority_intervention,spatial_block,auc_roc,0.9489431972832504,0.9286529886308116,0.9683899998730259
+logistic,priority_intervention,spatial_block,pr_auc,0.7051023330547307,0.6015535229340654,0.7861135061057126
+logistic,priority_intervention,spatial_block,priority_capture_top10,0.6049046321525886,0.47738931647132715,0.7874956792257172
+random_forest,priority_intervention,spatial_block,auc_roc,0.9476676357663525,0.9241850092617627,0.9666023143597053
+random_forest,priority_intervention,spatial_block,pr_auc,0.705666281811988,0.611473538451497,0.7714480330294091
+random_forest,priority_intervention,spatial_block,priority_capture_top10,0.6185286103542235,0.4848377296796076,0.7887373643698413
+lgbm_tuned,priority_intervention,spatial_block,auc_roc,0.9415449404852432,0.9129686410850265,0.9653562425928103
+lgbm_tuned,priority_intervention,spatial_block,pr_auc,0.6964899941651442,0.6010548400138331,0.774380398117967
+lgbm_tuned,priority_intervention,spatial_block,priority_capture_top10,0.6294277929155313,0.4806729248296753,0.7873548908105925
+lgbm_tuned minus income_only,adoption_rate,spatial_block,r2,0.12349835203482928,0.09091296917517769,0.1519769324474586
+lgbm_tuned minus income_only,adoption_rate,spatial_block,spearman,0.07056706461224793,0.04884634336023198,0.0918757107673678
+lgbm_tuned minus income_only,adoption_rate,spatial_block,gap_capture_top10,-0.003793679998781496,-0.042418014713610674,0.0036104236168319555
+lgbm_tuned minus income_only,adoption_rate,spatial_block,gap_capture_hh_top10,0.018896710303695274,-0.012286124186730646,0.05000408025307323
+lgbm_tuned minus income_only,priority_intervention,spatial_block,auc_roc,0.0488868763362732,0.021783074190832464,0.0758290432327184
+lgbm_tuned minus income_only,priority_intervention,spatial_block,pr_auc,0.15266743954745932,0.08063645733688017,0.25031836481167785
+lgbm_tuned minus income_only,priority_intervention,spatial_block,priority_capture_top10,0.14986376021798364,0.05868037695290007,0.22601371496720324
+lgbm_tuned minus lgbm_default,adoption_rate,spatial_block,r2,0.007545784365683761,-0.0026732564742029618,0.01762700552326306
+lgbm_tuned minus logistic,priority_intervention,spatial_block,auc_roc,-0.007398256798007208,-0.020089657119530622,0.004606776348478031

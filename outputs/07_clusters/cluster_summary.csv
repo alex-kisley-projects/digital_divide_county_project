@@ -1,0 +1,8 @@
+cluster_id,cluster_label,n,pop_share,metro_share,priority_share,stability,ookla_low_sample_share,ms_missing_share,imputed_share,svi_overall_mean,broadband_z,tier
+0,Low-Vulnerability Older Small-Town,721,0.042,0.25,0.0,0.905,0.148,0.004,0.008,0.176,-0.101,none
+1,Affluent Well-Connected Metro,460,0.306,0.8,0.0,0.902,0.002,0.015,0.015,0.257,0.928,none
+2,Infrastructure-Poor Rural,434,0.018,0.13,0.12,0.848,0.092,0.002,0.005,0.544,-1.18,watch
+3,Well-Connected Moderate,675,0.096,0.28,0.04,0.887,0.015,0.003,0.003,0.589,0.211,none
+4,Dense Diverse Urban,328,0.478,0.86,0.02,0.921,0.003,0.018,0.018,0.732,0.878,none
+5,"High-Vulnerability Rural, High Hispanic Share",217,0.037,0.21,0.27,0.95,0.078,0.005,0.005,0.833,-0.194,priority
+6,High-Vulnerability Multiple-Barrier,309,0.023,0.2,0.7,0.929,0.078,0.006,0.01,0.883,-0.744,priority

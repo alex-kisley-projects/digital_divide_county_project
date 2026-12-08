@@ -1,0 +1,2212 @@
+{
+ "n_counties": {
+  "value": 3144,
+  "text": "3,144",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_states": {
+  "value": 51,
+  "text": "51",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_final_columns": {
+  "value": 76,
+  "text": "76",
+  "source": "processed_data/final/county_digital_divide.parquet"
+ },
+ "n_fcc_missing": {
+  "value": 9,
+  "text": "9",
+  "source": "outputs/06_eda/missingness_by_variable.csv"
+ },
+ "n_ms_missing": {
+  "value": 22,
+  "text": "22",
+  "source": "outputs/06_eda/missingness_by_variable.csv"
+ },
+ "n_ookla_missing": {
+  "value": 4,
+  "text": "4",
+  "source": "outputs/06_eda/missingness_by_variable.csv"
+ },
+ "n_f477_withheld": {
+  "value": 80,
+  "text": "80",
+  "source": "outputs/06_eda/missingness_by_variable.csv"
+ },
+ "n_ookla_low_sample": {
+  "value": 200,
+  "text": "200",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_ookla_under_30": {
+  "value": 69,
+  "text": "69",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_high_moe": {
+  "value": 7,
+  "text": "7",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_usage_gt_avail": {
+  "value": 59,
+  "text": "59",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_ms_value_one": {
+  "value": 7,
+  "text": "7",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "key_vars_complete_share": {
+  "value": 0.9955470737913485,
+  "text": "99.55%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "present_bdc": {
+  "value": 0.9971374045801527,
+  "text": "99.7%",
+  "source": "processed_data/final/county_digital_divide.parquet (fcc_avail_25_3 not empty)"
+ },
+ "n_present_bdc": {
+  "value": 3135,
+  "text": "3,135",
+  "source": "processed_data/final/county_digital_divide.parquet (fcc_avail_25_3 not empty)"
+ },
+ "present_ookla": {
+  "value": 0.9987277353689568,
+  "text": "99.9%",
+  "source": "processed_data/final/county_digital_divide.parquet (ookla_dl_mbps not empty)"
+ },
+ "n_present_ookla": {
+  "value": 3140,
+  "text": "3,140",
+  "source": "processed_data/final/county_digital_divide.parquet (ookla_dl_mbps not empty)"
+ },
+ "present_ms": {
+  "value": 0.9930025445292621,
+  "text": "99.3%",
+  "source": "processed_data/final/county_digital_divide.parquet (ms_usage_2020 not empty)"
+ },
+ "n_present_ms": {
+  "value": 3122,
+  "text": "3,122",
+  "source": "processed_data/final/county_digital_divide.parquet (ms_usage_2020 not empty)"
+ },
+ "present_f477_conn": {
+  "value": 0.9745547073791349,
+  "text": "97.5%",
+  "source": "processed_data/final/county_digital_divide.parquet (f477_res_conn_k not empty)"
+ },
+ "n_present_f477_conn": {
+  "value": 3064,
+  "text": "3,064",
+  "source": "processed_data/final/county_digital_divide.parquet (f477_res_conn_k not empty)"
+ },
+ "moe_cv_cut": {
+  "value": 0.3,
+  "text": "0.30",
+  "source": "processed_data/analysis/analysis_base.parquet (acs_high_moe equals the CV rule)"
+ },
+ "price_benchmark": {
+  "value": 75.93000000000002,
+  "text": "$75.93",
+  "source": "processed_data/analysis/analysis_base.parquet (acs_median_income / affordability_index / 12)"
+ },
+ "affordable_2pct_median": {
+  "value": 101.56333333333333,
+  "text": "$101.56",
+  "source": "processed_data/analysis/analysis_base.parquet (affordable_price_2pct)"
+ },
+ "n_price_counties": {
+  "value": 3143,
+  "text": "3,143",
+  "source": "processed_data/analysis/analysis_base.parquet (affordable_price_2pct not empty)"
+ },
+ "n_price_above_2pct": {
+  "value": 331,
+  "text": "331",
+  "source": "processed_data/analysis/analysis_base.parquet (benchmark price above affordable_price_2pct)"
+ },
+ "share_price_above_2pct": {
+  "value": 0.10531339484568883,
+  "text": "10.5%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "speed_benchmark": {
+  "value": 100.0,
+  "text": "100",
+  "source": "processed_data/analysis/analysis_base.parquet (ookla_dl_mbps / speed_ratio)"
+ },
+ "median_avail_25_3": {
+  "value": 0.8614,
+  "text": "86.1%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_avail_100_20": {
+  "value": 0.7932,
+  "text": "79.3%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_avail_250_25": {
+  "value": 0.7327,
+  "text": "73.3%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_avail_1000_100": {
+  "value": 0.2227,
+  "text": "22.3%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_counties_fcc": {
+  "value": 3135,
+  "text": "3,135",
+  "source": "processed_data/final/county_digital_divide.parquet"
+ },
+ "share_avail_25_3_ge90": {
+  "value": 0.40223285486443383,
+  "text": "40.2%",
+  "source": "processed_data/final/county_digital_divide.parquet (fcc_avail_25_3 >= 0.9, counties with data)"
+ },
+ "units_avail_25_3": {
+  "value": 0.9272869663368878,
+  "text": "92.7%",
+  "source": "processed_data/final/county_digital_divide.parquet (weighted by fcc_units)"
+ },
+ "share_avail_100_20_ge90": {
+  "value": 0.29952153110047847,
+  "text": "30.0%",
+  "source": "processed_data/final/county_digital_divide.parquet (fcc_avail_100_20 >= 0.9, counties with data)"
+ },
+ "units_avail_100_20": {
+  "value": 0.8971406743891454,
+  "text": "89.7%",
+  "source": "processed_data/final/county_digital_divide.parquet (weighted by fcc_units)"
+ },
+ "share_avail_250_25_ge90": {
+  "value": 0.23476874003189793,
+  "text": "23.5%",
+  "source": "processed_data/final/county_digital_divide.parquet (fcc_avail_250_25 >= 0.9, counties with data)"
+ },
+ "units_avail_250_25": {
+  "value": 0.8688997658811975,
+  "text": "86.9%",
+  "source": "processed_data/final/county_digital_divide.parquet (weighted by fcc_units)"
+ },
+ "median_adoption": {
+  "value": 0.8349216925471662,
+  "text": "83.5%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "min_adoption": {
+  "value": 0.3596938775510204,
+  "text": "36.0%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "p10_adoption": {
+  "value": 0.7342221492557419,
+  "text": "73.4%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_gap": {
+  "value": 0.022223232164386486,
+  "text": "2.2",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_gap_negative": {
+  "value": 1380,
+  "text": "1,380",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "p90_gap": {
+  "value": 0.14220521955459642,
+  "text": "14.2",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_gap_wired": {
+  "value": 0.20431059407321783,
+  "text": "20.4",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "p90_gap_wired": {
+  "value": 0.35513416162055705,
+  "text": "35.5",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_gap_wired_negative": {
+  "value": 306,
+  "text": "306",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_wired_rate": {
+  "value": 0.6184865122901604,
+  "text": "61.8%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "gap_any_wired_rho": {
+  "value": 0.8141996919392607,
+  "text": "0.814",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "lfw_add_median": {
+  "value": 0.024599999999999955,
+  "text": "2.5",
+  "source": "raw_data/fcc/bdc_us_fixed_broadband_summary_by_geography_D22_02may2025.zip (All Wired and Licensed Fixed Wireless minus All Wired, 25/3, median county)"
+ },
+ "median_dl": {
+  "value": 166.63626506908875,
+  "text": "167",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_ul": {
+  "value": 42.872029041607206,
+  "text": "43",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_lat": {
+  "value": 30.66709785335935,
+  "text": "31",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "p10_dl": {
+  "value": 65.59716447097448,
+  "text": "66",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_income": {
+  "value": 60938.0,
+  "text": "$60,938",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "bill_share_median": {
+  "value": 0.014952246545669373,
+  "text": "1.5%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_providers": {
+  "value": 12.0,
+  "text": "12",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "share_tech_mix_4plus": {
+  "value": 0.8271132376395535,
+  "text": "82.7%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "median_fiber": {
+  "value": 0.2742,
+  "text": "27.4%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_metro": {
+  "value": 1186,
+  "text": "1,186",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_nonmetro": {
+  "value": 1958,
+  "text": "1,958",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "ur_adopt": {
+  "value": 0.05839,
+  "text": "5.8",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_adopt_lo": {
+  "value": 0.05352,
+  "text": "5.4",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_adopt_hi": {
+  "value": 0.06326,
+  "text": "6.3",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_a25": {
+  "value": 0.12605,
+  "text": "12.6",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_a25_lo": {
+  "value": 0.1131,
+  "text": "11.3",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_a25_hi": {
+  "value": 0.14035,
+  "text": "14.0",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_a100": {
+  "value": 0.18585,
+  "text": "18.6",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_a100_lo": {
+  "value": 0.1697,
+  "text": "17.0",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_a100_hi": {
+  "value": 0.19885,
+  "text": "19.9",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_dl": {
+  "value": 82.51893,
+  "text": "82.5",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_dl_lo": {
+  "value": 77.58017,
+  "text": "77.6",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_dl_hi": {
+  "value": 86.90292,
+  "text": "86.9",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_gap": {
+  "value": 0.05761,
+  "text": "5.8",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_gap_lo": {
+  "value": 0.04678,
+  "text": "4.7",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_gap_hi": {
+  "value": 0.06662,
+  "text": "6.7",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_adopt_metro": {
+  "value": 0.8729,
+  "text": "87.3%",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "ur_adopt_nonmetro": {
+  "value": 0.81451,
+  "text": "81.5%",
+  "source": "outputs/06_eda/urban_rural_gap.csv"
+ },
+ "kw_adopt_rucc_eps2": {
+  "value": 0.21177972650847382,
+  "text": "0.212",
+  "source": "outputs/06_eda/group_tests.csv"
+ },
+ "kw_adopt_svi_eps2": {
+  "value": 0.13194340777987856,
+  "text": "0.132",
+  "source": "outputs/06_eda/group_tests.csv"
+ },
+ "kw_gap_svi_p": {
+  "value": 0.06627217930684921,
+  "text": "0.066",
+  "source": "outputs/06_eda/group_tests.csv"
+ },
+ "south_priority": {
+  "value": 318,
+  "text": "318",
+  "source": "outputs/06_eda/region_summary.csv"
+ },
+ "south_pct_priority": {
+  "value": 0.223629,
+  "text": "22.4%",
+  "source": "outputs/06_eda/region_summary.csv"
+ },
+ "south_adoption": {
+  "value": 0.8094,
+  "text": "80.9%",
+  "source": "outputs/06_eda/region_summary.csv"
+ },
+ "northeast_adoption": {
+  "value": 0.8683,
+  "text": "86.8%",
+  "source": "outputs/06_eda/region_summary.csv"
+ },
+ "northeast_priority": {
+  "value": 0,
+  "text": "0",
+  "source": "outputs/06_eda/region_summary.csv"
+ },
+ "state_low1": {
+  "value": 0.7437,
+  "text": "74.4%",
+  "source": "outputs/06_eda/state_summary.csv"
+ },
+ "state_low2": {
+  "value": 0.7636,
+  "text": "76.4%",
+  "source": "outputs/06_eda/state_summary.csv"
+ },
+ "state_high1": {
+  "value": 0.9076,
+  "text": "90.8%",
+  "source": "outputs/06_eda/state_summary.csv"
+ },
+ "state_gap_low": {
+  "value": -0.3835,
+  "text": "-38.4",
+  "source": "outputs/06_eda/state_summary.csv"
+ },
+ "state_gap_high": {
+  "value": 0.1407,
+  "text": "14.1",
+  "source": "outputs/06_eda/state_summary.csv"
+ },
+ "within_state_adopt": {
+  "value": 0.78305,
+  "text": "78%",
+  "source": "outputs/06_eda/variance_decomposition.csv"
+ },
+ "moran_adopt": {
+  "value": 0.49055803514022783,
+  "text": "0.491",
+  "source": "outputs/06_eda/morans_i_global.csv"
+ },
+ "moran_gap": {
+  "value": 0.39575501526155993,
+  "text": "0.396",
+  "source": "outputs/06_eda/morans_i_global.csv"
+ },
+ "moran_a25": {
+  "value": 0.4348979163455202,
+  "text": "0.435",
+  "source": "outputs/06_eda/morans_i_global.csv"
+ },
+ "moran_dl": {
+  "value": 0.37706124869858026,
+  "text": "0.377",
+  "source": "outputs/06_eda/morans_i_global.csv"
+ },
+ "moran_p_max": {
+  "value": 0.001,
+  "text": "0.001",
+  "source": "outputs/06_eda/morans_i_global.csv"
+ },
+ "lisa_ll_adopt": {
+  "value": 406,
+  "text": "406",
+  "source": "processed_data/analysis/lisa_clusters.parquet"
+ },
+ "lisa_hh_adopt": {
+  "value": 516,
+  "text": "516",
+  "source": "processed_data/analysis/lisa_clusters.parquet"
+ },
+ "lisa_ll_share_svi_q4": {
+  "value": 0.31806615776081426,
+  "text": "31.8%",
+  "source": "processed_data/analysis/lisa_clusters.parquet + processed_data/analysis/analysis_base.parquet"
+ },
+ "lisa_ll_share_svi_q1": {
+  "value": 0.010178117048346057,
+  "text": "1.0%",
+  "source": "processed_data/analysis/lisa_clusters.parquet + processed_data/analysis/analysis_base.parquet"
+ },
+ "ll_in_svi_q4": {
+  "value": 0.6157635467980296,
+  "text": "61.6%",
+  "source": "processed_data/analysis/lisa_clusters.parquet + processed_data/analysis/analysis_base.parquet"
+ },
+ "lisa_sig_adopt": {
+  "value": 997,
+  "text": "997",
+  "source": "processed_data/analysis/lisa_clusters.parquet"
+ },
+ "lisa_fdr_adopt": {
+  "value": 465,
+  "text": "465",
+  "source": "processed_data/analysis/lisa_clusters.parquet (FDR 5%)"
+ },
+ "lisa_ll_fdr": {
+  "value": 167,
+  "text": "167",
+  "source": "processed_data/analysis/lisa_clusters.parquet (FDR 5%)"
+ },
+ "lisa_hh_fdr": {
+  "value": 277,
+  "text": "277",
+  "source": "processed_data/analysis/lisa_clusters.parquet (FDR 5%)"
+ },
+ "h1_adopt_all": {
+  "value": -0.3755,
+  "text": "-0.376",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_all_lo": {
+  "value": -0.4051,
+  "text": "-0.405",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_all_hi": {
+  "value": -0.345,
+  "text": "-0.345",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_metro": {
+  "value": -0.3283,
+  "text": "-0.33",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_metro_lo": {
+  "value": -0.3809,
+  "text": "-0.38",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_metro_hi": {
+  "value": -0.2777,
+  "text": "-0.28",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_adj": {
+  "value": -0.4699,
+  "text": "-0.47",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_adj_lo": {
+  "value": -0.5167,
+  "text": "-0.52",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_adj_hi": {
+  "value": -0.424,
+  "text": "-0.42",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_remote": {
+  "value": -0.399,
+  "text": "-0.40",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_remote_lo": {
+  "value": -0.456,
+  "text": "-0.46",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_adopt_remote_hi": {
+  "value": -0.343,
+  "text": "-0.34",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_all": {
+  "value": -0.1107,
+  "text": "-0.11",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_all_lo": {
+  "value": -0.148,
+  "text": "-0.15",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_all_hi": {
+  "value": -0.0756,
+  "text": "-0.08",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_metro": {
+  "value": 0.072,
+  "text": "0.07",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_metro_lo": {
+  "value": 0.0181,
+  "text": "0.02",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_metro_hi": {
+  "value": 0.1275,
+  "text": "0.13",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_adj": {
+  "value": -0.1565,
+  "text": "-0.16",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_adj_lo": {
+  "value": -0.2124,
+  "text": "-0.21",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_adj_hi": {
+  "value": -0.0983,
+  "text": "-0.10",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_remote": {
+  "value": -0.1726,
+  "text": "-0.17",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_remote_lo": {
+  "value": -0.234,
+  "text": "-0.23",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_a25_remote_hi": {
+  "value": -0.1114,
+  "text": "-0.11",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_all": {
+  "value": 0.0431,
+  "text": "0.04",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_all_lo": {
+  "value": 0.0075,
+  "text": "0.01",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_all_hi": {
+  "value": 0.0786,
+  "text": "0.08",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_metro": {
+  "value": 0.1239,
+  "text": "0.12",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_metro_lo": {
+  "value": 0.0701,
+  "text": "0.07",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_metro_hi": {
+  "value": 0.1798,
+  "text": "0.18",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_adj": {
+  "value": 0.0018,
+  "text": "0.00",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_adj_lo": {
+  "value": -0.0561,
+  "text": "-0.06",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_adj_hi": {
+  "value": 0.0625,
+  "text": "0.06",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_remote": {
+  "value": 0.1212,
+  "text": "0.12",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_remote_lo": {
+  "value": 0.0583,
+  "text": "0.06",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "h1_dl_remote_hi": {
+  "value": 0.1848,
+  "text": "0.18",
+  "source": "outputs/06_eda/h1_svi_by_stratum.csv"
+ },
+ "ols_inc_pp": {
+  "value": 3.40609745,
+  "text": "3.41",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_inc_p": {
+  "value": 2.154069826e-42,
+  "text": "< 0.001",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_edu_pp": {
+  "value": 1.7429754419999999,
+  "text": "1.74",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_edu_p": {
+  "value": 7.004309956e-22,
+  "text": "< 0.001",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_rucc_pp": {
+  "value": -0.46138694410000003,
+  "text": "-0.46",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_rucc_p": {
+  "value": 0.001420161147,
+  "text": "0.001",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_svi_pp": {
+  "value": 0.04103934809,
+  "text": "0.04",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_svi_p": {
+  "value": 0.9653935236,
+  "text": "0.965",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_a25_pp": {
+  "value": 0.4479248717,
+  "text": "0.45",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_a25_p": {
+  "value": 0.1205573636,
+  "text": "0.121",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_svi_vif": {
+  "value": 102.7144436,
+  "text": "103",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "vif_white": {
+  "value": 14.11728569,
+  "text": "14",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "vif_minority": {
+  "value": 12.30393688,
+  "text": "12",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_minority_pp": {
+  "value": 0.8800542698,
+  "text": "+0.88",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_minority_p": {
+  "value": 0.009954225619,
+  "text": "0.010",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_white_pp": {
+  "value": 2.730193472,
+  "text": "+2.73",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_white_p": {
+  "value": 9.485340144e-08,
+  "text": "< 0.001",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_hisp_pp": {
+  "value": 0.7358756186000001,
+  "text": "+0.74",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_hisp_p": {
+  "value": 0.007432692116,
+  "text": "0.007",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_black_pp": {
+  "value": -0.02598385807,
+  "text": "-0.03",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_black_p": {
+  "value": 0.9270267022,
+  "text": "0.927",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_dis_pp": {
+  "value": 0.1078606468,
+  "text": "+0.11",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_dis_p": {
+  "value": 0.5561837842,
+  "text": "0.556",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_renter_pp": {
+  "value": 0.35150914099999997,
+  "text": "+0.35",
+  "source": "outputs/08_models/ols_coefficients.csv (coef x 100, per SD)"
+ },
+ "ols_renter_p": {
+  "value": 0.11466472,
+  "text": "0.115",
+  "source": "outputs/08_models/ols_coefficients.csv"
+ },
+ "ols_resid_moran": {
+  "value": 0.206,
+  "text": "0.206",
+  "source": "scripts/08_models/08_spatial_cv_models.ipynb (saved output, cell 16)"
+ },
+ "km_spatial": {
+  "value": 320.0,
+  "text": "320",
+  "source": "scripts/08_models/08_spatial_cv_models.ipynb (saved output, cell 10)"
+ },
+ "km_state": {
+  "value": 82.0,
+  "text": "82",
+  "source": "scripts/08_models/08_spatial_cv_models.ipynb (saved output, cell 10)"
+ },
+ "r2_income_only": {
+  "value": 0.5057402451364422,
+  "text": "0.506",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_ols": {
+  "value": 0.5951339559506746,
+  "text": "0.595",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_fraclogit": {
+  "value": 0.5663687957193146,
+  "text": "0.566",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_random_forest": {
+  "value": 0.6244600836392176,
+  "text": "0.624",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_lgbm_default": {
+  "value": 0.6216928128055877,
+  "text": "0.622",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_lgbm_tuned": {
+  "value": 0.6292385971712715,
+  "text": "0.629",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_ols_random": {
+  "value": 0.6434958178709231,
+  "text": "0.643",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_ols_state_held_out": {
+  "value": 0.6262567491386957,
+  "text": "0.626",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_lgbm_default_random": {
+  "value": 0.6479383030789277,
+  "text": "0.648",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_lgbm_default_state_held_out": {
+  "value": 0.6291792213362556,
+  "text": "0.629",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "r2_gap_lgbm": {
+  "value": 0.7536210807589863,
+  "text": "0.754",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "ci_r2_lgbm": {
+  "value": 0.6292385971712715,
+  "text": "0.629",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_lgbm_lo": {
+  "value": 0.5838315119099182,
+  "text": "0.584",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_lgbm_hi": {
+  "value": 0.6633293436690401,
+  "text": "0.663",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_inc": {
+  "value": 0.5057402451364422,
+  "text": "0.506",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_inc_lo": {
+  "value": 0.4540828931874852,
+  "text": "0.454",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_inc_hi": {
+  "value": 0.5517112150735604,
+  "text": "0.552",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_rho_lgbm": {
+  "value": 0.810335613304936,
+  "text": "0.810",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_rho_lgbm_lo": {
+  "value": 0.7726078404869845,
+  "text": "0.773",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_rho_lgbm_hi": {
+  "value": 0.842141592014796,
+  "text": "0.842",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_lgbm": {
+  "value": 0.38196498288484493,
+  "text": "38.2%",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_lgbm_lo": {
+  "value": 0.3436319724421939,
+  "text": "34.4%",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_lgbm_hi": {
+  "value": 0.42433735071254686,
+  "text": "42.4%",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_inc": {
+  "value": 0.36306827258114965,
+  "text": "36.3%",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_inc_lo": {
+  "value": 0.3155553073365482,
+  "text": "31.6%",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_inc_hi": {
+  "value": 0.4101856179355424,
+  "text": "41.0%",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_gain": {
+  "value": 0.12349835203482928,
+  "text": "0.123",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_gain_lo": {
+  "value": 0.09091296917517769,
+  "text": "0.091",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_r2_gain_hi": {
+  "value": 0.1519769324474586,
+  "text": "0.152",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_gain": {
+  "value": 0.018896710303695274,
+  "text": "1.9",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_gain_lo": {
+  "value": -0.012286124186730646,
+  "text": "-1.2",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "ci_cap_gain_hi": {
+  "value": 0.05000408025307323,
+  "text": "5.0",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_lgbm": {
+  "value": 0.9415449404852432,
+  "text": "0.942",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_lgbm_lo": {
+  "value": 0.9129686410850265,
+  "text": "0.913",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_lgbm_hi": {
+  "value": 0.9653562425928103,
+  "text": "0.965",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_inc": {
+  "value": 0.89265806414897,
+  "text": "0.893",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_inc_lo": {
+  "value": 0.847360007379507,
+  "text": "0.847",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_inc_hi": {
+  "value": 0.9332396644462093,
+  "text": "0.933",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_logit": {
+  "value": 0.9489431972832504,
+  "text": "0.949",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_logit_lo": {
+  "value": 0.9286529886308116,
+  "text": "0.929",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_logit_hi": {
+  "value": 0.9683899998730259,
+  "text": "0.968",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_gain": {
+  "value": 0.0488868763362732,
+  "text": "0.049",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_gain_lo": {
+  "value": 0.021783074190832464,
+  "text": "0.022",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_gain_hi": {
+  "value": 0.0758290432327184,
+  "text": "0.076",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "prauc_lgbm": {
+  "value": 0.6964899941651442,
+  "text": "0.696",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "prauc_inc": {
+  "value": 0.5438225546176849,
+  "text": "0.544",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "tune_gain": {
+  "value": 0.007545784365683761,
+  "text": "+0.0075",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "tune_gain_lo": {
+  "value": -0.0026732564742029618,
+  "text": "-0.003",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "tune_gain_hi": {
+  "value": 0.01762700552326306,
+  "text": "0.018",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_vs_logit": {
+  "value": -0.007398256798007208,
+  "text": "-0.007",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_vs_logit_lo": {
+  "value": -0.020089657119530622,
+  "text": "-0.020",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "auc_vs_logit_hi": {
+  "value": 0.004606776348478031,
+  "text": "0.005",
+  "source": "outputs/08_models/model_performance_ci.csv"
+ },
+ "svi_rebuild_r2": {
+  "value": 0.85,
+  "text": "0.85",
+  "source": "outputs/11_policy/model_card.md"
+ },
+ "shap_share_inc": {
+  "value": 0.4292307164876236,
+  "text": "42.9%",
+  "source": "outputs/09_explain/shap_group_importance_adoption_rate.csv"
+ },
+ "shap_share_infra": {
+  "value": 0.16499211209115133,
+  "text": "16.5%",
+  "source": "outputs/09_explain/shap_group_importance_adoption_rate.csv"
+ },
+ "shap_share_rur": {
+  "value": 0.11815029500468643,
+  "text": "11.8%",
+  "source": "outputs/09_explain/shap_group_importance_adoption_rate.csv"
+ },
+ "shap_share_svi": {
+  "value": 0.1097769427238635,
+  "text": "11.0%",
+  "source": "outputs/09_explain/shap_group_importance_adoption_rate.csv"
+ },
+ "shap_share_race": {
+  "value": 0.1060761909076847,
+  "text": "10.6%",
+  "source": "outputs/09_explain/shap_group_importance_adoption_rate.csv"
+ },
+ "shap_share_age": {
+  "value": 0.04967245861928409,
+  "text": "5.0%",
+  "source": "outputs/09_explain/shap_group_importance_adoption_rate.csv"
+ },
+ "shap_inc_pp": {
+  "value": 2.509812397842484,
+  "text": "2.51",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv (x 100)"
+ },
+ "shap_inc_pp_lo": {
+  "value": 2.337135865849618,
+  "text": "2.34",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "shap_inc_pp_hi": {
+  "value": 2.7068434444311484,
+  "text": "2.71",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "shap_edu_pp": {
+  "value": 0.9800655864940994,
+  "text": "0.98",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv (x 100)"
+ },
+ "shap_a25_rank": {
+  "value": 11,
+  "text": "11",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_minority": {
+  "value": 3,
+  "text": "3",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_ht": {
+  "value": 14,
+  "text": "14",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_soc": {
+  "value": 20,
+  "text": "20",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_hh": {
+  "value": 25,
+  "text": "25",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_svi": {
+  "value": 24,
+  "text": "24",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_minority_lo": {
+  "value": 3.0,
+  "text": "3",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "rank_minority_hi": {
+  "value": 4.0,
+  "text": "4",
+  "source": "outputs/09_explain/shap_importance_ci_adoption_rate.csv"
+ },
+ "ale_edu_per10": {
+  "value": 1.69,
+  "text": "1.69",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 33)"
+ },
+ "ale_inc_50_60": {
+  "value": 2.93,
+  "text": "2.93",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 33)"
+ },
+ "ale_inc_90_100": {
+  "value": 0.37,
+  "text": "0.37",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 33)"
+ },
+ "shap_inc_zero": {
+  "value": 58381.0,
+  "text": "$58,381",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 23)"
+ },
+ "oof_r2_shap": {
+  "value": 0.6331,
+  "text": "0.633",
+  "source": "outputs/run_log.jsonl (09)"
+ },
+ "cs_fo": {
+  "value": 0.571048525611178,
+  "text": "0.57",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fo_lo": {
+  "value": 0.5446985721374877,
+  "text": "0.54",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fo_hi": {
+  "value": 0.5977634047742039,
+  "text": "0.60",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fm": {
+  "value": 0.6588441974359683,
+  "text": "0.66",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fm_lo": {
+  "value": 0.6373495906870718,
+  "text": "0.64",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fm_hi": {
+  "value": 0.679679833935756,
+  "text": "0.68",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_om": {
+  "value": 0.6278620158235533,
+  "text": "0.63",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_om_lo": {
+  "value": 0.6030985311311982,
+  "text": "0.60",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_om_hi": {
+  "value": 0.6502426257538457,
+  "text": "0.65",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fo_metro": {
+  "value": 0.6408633028892593,
+  "text": "0.64",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fo_remote": {
+  "value": 0.35352255569793817,
+  "text": "0.35",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fo_svi1": {
+  "value": 0.448663945979629,
+  "text": "0.45",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "cs_fo_svi4": {
+  "value": 0.6567778633784624,
+  "text": "0.66",
+  "source": "outputs/10_robustness/cross_source_correlations.csv"
+ },
+ "or_rucc": {
+  "value": 2.138046130382801,
+  "text": "2.14",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_rucc_lo": {
+  "value": 1.5950423594986087,
+  "text": "1.60",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_rucc_hi": {
+  "value": 2.8659058666515977,
+  "text": "2.87",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_minority": {
+  "value": 2.5248218765127715,
+  "text": "2.52",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_minority_lo": {
+  "value": 1.7752328086567724,
+  "text": "1.78",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_minority_hi": {
+  "value": 3.590923667606674,
+  "text": "3.59",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_svi": {
+  "value": 0.9584303969631076,
+  "text": "0.96",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_svi_lo": {
+  "value": 0.7409597133479717,
+  "text": "0.74",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "or_svi_hi": {
+  "value": 1.2397284349945075,
+  "text": "1.24",
+  "source": "outputs/10_robustness/usage_flag_logit.csv"
+ },
+ "h3_delta_rural": {
+  "value": 0.21230443655052533,
+  "text": "+0.21",
+  "source": "outputs/10_robustness/h3_discrepancy_tests.csv"
+ },
+ "h3_delta_svi": {
+  "value": -0.21270806658130603,
+  "text": "-0.21",
+  "source": "outputs/10_robustness/h3_discrepancy_tests.csv"
+ },
+ "h3_share_remote": {
+  "value": 0.07590759075907591,
+  "text": "7.6%",
+  "source": "outputs/10_robustness/h3_discrepancy_tests.csv"
+ },
+ "h3_share_metro": {
+  "value": 0.007633587786259542,
+  "text": "0.8%",
+  "source": "outputs/10_robustness/h3_discrepancy_tests.csv"
+ },
+ "h2_svi_diff": {
+  "value": 0.010920486555697828,
+  "text": "1.1",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_svi_delta": {
+  "value": 0.030367515300158576,
+  "text": "0.03",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_svi_p": {
+  "value": 0.2988019915230007,
+  "text": "0.30",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_inc_diff": {
+  "value": 0.12871088348271453,
+  "text": "12.9",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_inc_delta": {
+  "value": 0.39579087843321137,
+  "text": "0.40",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_inc_p": {
+  "value": 8.785004397233357e-42,
+  "text": "< 0.001",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_rur_diff": {
+  "value": 0.07650917694415899,
+  "text": "7.7",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_rur_delta": {
+  "value": 0.2591190895679958,
+  "text": "0.26",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "h2_rur_p": {
+  "value": 5.7915286907031865e-34,
+  "text": "< 0.001",
+  "source": "outputs/09_explain/h2_usage_gap_groups.csv"
+ },
+ "r2_usage_gap": {
+  "value": 0.3806,
+  "text": "0.381",
+  "source": "outputs/run_log.jsonl (09)"
+ },
+ "r2_speed_ratio": {
+  "value": 0.578,
+  "text": "0.578",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 18)"
+ },
+ "svi_acs_rho": {
+  "value": 0.969,
+  "text": "0.969",
+  "source": "outputs/quality_report.html"
+ },
+ "n_clusters": {
+  "value": 7,
+  "text": "7",
+  "source": "outputs/07_clusters/cluster_summary.csv"
+ },
+ "ari_gmm": {
+  "value": 0.3050039251226644,
+  "text": "0.31",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "ari_gmm_diag": {
+  "value": 0.44635601580989925,
+  "text": "0.45",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "ari_ward": {
+  "value": 0.37658272915046054,
+  "text": "0.38",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "ari_weighted": {
+  "value": 0.3119974230387973,
+  "text": "0.31",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "stab_mean": {
+  "value": 0.8998568702290078,
+  "text": "0.90",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "sil_k7": {
+  "value": 0.1601065233731966,
+  "text": "0.16",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "stab_below_08": {
+  "value": 0.1765267175572519,
+  "text": "17.7%",
+  "source": "outputs/07_clusters/model_selection.csv"
+ },
+ "sil_k3": {
+  "value": 0.18902775296325192,
+  "text": "0.189",
+  "source": "outputs/07_clusters/model_selection.csv (k = 3)"
+ },
+ "ch_k3": {
+  "value": 815.7868334450395,
+  "text": "816",
+  "source": "outputs/07_clusters/model_selection.csv (k = 3)"
+ },
+ "ch_k7": {
+  "value": 546.0663453862578,
+  "text": "546",
+  "source": "outputs/07_clusters/model_selection.csv (k = 7)"
+ },
+ "stab_k3": {
+  "value": 0.9670388040712468,
+  "text": "0.967",
+  "source": "outputs/07_clusters/model_selection.csv (k = 3)"
+ },
+ "stab_k7": {
+  "value": 0.8998568702290078,
+  "text": "0.900",
+  "source": "outputs/07_clusters/model_selection.csv (k = 7)"
+ },
+ "db_k3": {
+  "value": 1.5948690274713861,
+  "text": "1.595",
+  "source": "outputs/07_clusters/model_selection.csv (k = 3)"
+ },
+ "db_k7": {
+  "value": 1.5646404130584088,
+  "text": "1.565",
+  "source": "outputs/07_clusters/model_selection.csv (k = 7)"
+ },
+ "ari_diag_k3": {
+  "value": 0.7334188458513582,
+  "text": "0.73",
+  "source": "outputs/07_clusters/model_selection.csv (k = 3)"
+ },
+ "ari_diag_k4": {
+  "value": 0.7157114896330482,
+  "text": "0.72",
+  "source": "outputs/07_clusters/model_selection.csv (k = 4)"
+ },
+ "priority_in_priority_clusters": {
+  "value": 0.7493188010899182,
+  "text": "74.9%",
+  "source": "processed_data/analysis/county_clusters.parquet + outputs/07_clusters/cluster_summary.csv"
+ },
+ "sil_shap_k3": {
+  "value": 0.188,
+  "text": "0.188",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 28)"
+ },
+ "ari_shap_phase2": {
+  "value": 0.2395,
+  "text": "0.24",
+  "source": "outputs/run_log.jsonl (09)"
+ },
+ "shap_pc1_share": {
+  "value": 0.739,
+  "text": "74%",
+  "source": "scripts/09_explain/09_shap_explain.ipynb (saved output, cell 28)"
+ },
+ "cluster_consensus": {
+  "value": 0.6494910941475827,
+  "text": "65%",
+  "source": "processed_data/analysis/county_clusters.parquet"
+ },
+ "nome_hispanic": {
+  "value": 0.02006388500698742,
+  "text": "2%",
+  "source": "processed_data/analysis/county_clusters.parquet + processed_data/analysis/analysis_base.parquet (Nome Census Area, 02180)"
+ },
+ "n_priority": {
+  "value": 367.0,
+  "text": "367",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_counties": {
+  "value": 0.1167,
+  "text": "11.7%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_households": {
+  "value": 0.026,
+  "text": "2.6%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_divide": {
+  "value": 0.0613,
+  "text": "6.1%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_divide_lo": {
+  "value": 0.053,
+  "text": "5.3%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_divide_hi": {
+  "value": 0.0699,
+  "text": "7.0%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_enrich": {
+  "value": 2.3535,
+  "text": "2.35",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_enrich_lo": {
+  "value": 2.2662,
+  "text": "2.27",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_enrich_hi": {
+  "value": 2.4473,
+  "text": "2.45",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_rate_priority": {
+  "value": 0.2743,
+  "text": "27.4%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_hh_no_bb": {
+  "value": 898007.0,
+  "text": "898,007",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_rate_other": {
+  "value": 0.1123,
+  "text": "11.2%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "h4_top367_divide": {
+  "value": 0.6048,
+  "text": "60.5%",
+  "source": "outputs/11_policy/h4_group_shares.csv"
+ },
+ "gini_nonadoption": {
+  "value": 0.218,
+  "text": "0.218",
+  "source": "scripts/11_policy/11_priority_and_report.ipynb (saved output, cell 16)"
+ },
+ "h4_ratio_other": {
+  "value": 2.4425645592163847,
+  "text": "2.44",
+  "source": "outputs/11_policy/h4_group_shares.csv (rate in rule counties / rate in all other counties)"
+ },
+ "metro_share_divide": {
+  "value": 0.7790781452835258,
+  "text": "77.9%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "national_no_bb": {
+  "value": 14652439.0,
+  "text": "14,652,439",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "la_no_bb": {
+  "value": 329279.0,
+  "text": "329,000",
+  "source": "processed_data/analysis/analysis_base.parquet (Los Angeles County, 06037; rounded to thousands)"
+ },
+ "cut_svi": {
+  "value": 0.7499750000000001,
+  "text": "0.7500",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "cut_adoption": {
+  "value": 0.7866145249553879,
+  "text": "78.7%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "expected_overlap": {
+  "value": 196.5,
+  "text": "196.5",
+  "source": "config/analysis.yaml (quartile rule, if unrelated)"
+ },
+ "pri_avail_100_20": {
+  "value": 0.5675506811989101,
+  "text": "57%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "oth_avail_100_20": {
+  "value": 0.7478428829479767,
+  "text": "75%",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "tier_afford": {
+  "value": 117,
+  "text": "117",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_afford_hh": {
+  "value": 487469,
+  "text": "487,469",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_afford_access": {
+  "value": 206,
+  "text": "206",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_afford_access_hh": {
+  "value": 315213,
+  "text": "315,213",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_multi": {
+  "value": 26,
+  "text": "26",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_multi_hh": {
+  "value": 36336,
+  "text": "36,336",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_infra": {
+  "value": 10,
+  "text": "10",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_infra_hh": {
+  "value": 8781,
+  "text": "8,781",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_elderly": {
+  "value": 1,
+  "text": "1",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_elderly_hh": {
+  "value": 4005,
+  "text": "4,005",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_needs": {
+  "value": 1,
+  "text": "1",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_needs_hh": {
+  "value": 2533,
+  "text": "2,533",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_none": {
+  "value": 6,
+  "text": "6",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_none_hh": {
+  "value": 43670,
+  "text": "43,670",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "tier_afford_access_nonmetro": {
+  "value": 0.9029,
+  "text": "90%",
+  "source": "outputs/11_policy/priority_matrix.csv"
+ },
+ "n_watch": {
+  "value": 99,
+  "text": "99",
+  "source": "processed_data/analysis/county_scores.parquet"
+ },
+ "pri_income_family": {
+  "value": 331,
+  "text": "331",
+  "source": "processed_data/analysis/county_scores.parquet"
+ },
+ "dvs_alpha": {
+  "value": 0.6588690913051563,
+  "text": "0.66",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_alpha_conn": {
+  "value": 0.757641974259941,
+  "text": "0.76",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_pc1": {
+  "value": 0.5192265022486027,
+  "text": "51.9%",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_pc2": {
+  "value": 0.28266902766830765,
+  "text": "28.3%",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_ext_ms": {
+  "value": -0.7449285883894299,
+  "text": "-0.74",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_ext_f477": {
+  "value": -0.7786286904260021,
+  "text": "-0.78",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_conv_inc": {
+  "value": -0.7063700634826471,
+  "text": "-0.71",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_conv_nocomp": {
+  "value": 0.6872531829917388,
+  "text": "0.69",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_conv_cell": {
+  "value": 0.47523230242892733,
+  "text": "0.48",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_conv_edu": {
+  "value": -0.6774246075130628,
+  "text": "-0.68",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_loo_min": {
+  "value": 0.9367571108733374,
+  "text": "0.937",
+  "source": "outputs/11_policy/dvs_validation.csv"
+ },
+ "dvs_w_mean_rho": {
+  "value": 0.914,
+  "text": "0.914",
+  "source": "outputs/run_log.jsonl (11)"
+ },
+ "dvs_w_min_rho": {
+  "value": 0.549,
+  "text": "0.549",
+  "source": "scripts/11_policy/11_priority_and_report.ipynb (saved output, cell 10)"
+ },
+ "dvs_top10_keep": {
+  "value": 0.763,
+  "text": "76.3%",
+  "source": "scripts/11_policy/11_priority_and_report.ipynb (saved output, cell 10)"
+ },
+ "dvs_top10_n": {
+  "value": 315,
+  "text": "315",
+  "source": "scripts/11_policy/11_priority_and_report.ipynb (saved output, cell 10)"
+ },
+ "dvs_rank_width": {
+  "value": 1022,
+  "text": "1,022",
+  "source": "scripts/11_policy/11_priority_and_report.ipynb (saved output, cell 10)"
+ },
+ "dvs_auc_rule": {
+  "value": 0.913,
+  "text": "0.913",
+  "source": "scripts/11_policy/11_priority_and_report.ipynb (saved output, cell 12)"
+ },
+ "lever_demand_pts": {
+  "value": 6.035553950953679,
+  "text": "6.0",
+  "source": "outputs/11_policy/priority_counties.csv (mean demand pull, rule counties)"
+ },
+ "lever_supply_pts": {
+  "value": 1.2646234332425068,
+  "text": "1.3",
+  "source": "outputs/11_policy/priority_counties.csv (mean supply pull, rule counties)"
+ },
+ "n_supply_barrier": {
+  "value": 242,
+  "text": "242",
+  "source": "outputs/11_policy/priority_counties.csv (supply pull <= -0.5 points)"
+ },
+ "n_demand_barrier": {
+  "value": 350,
+  "text": "350",
+  "source": "outputs/11_policy/priority_counties.csv (demand pull <= -0.5 points)"
+ },
+ "dvs_two_pillar_rho": {
+  "value": 0.8968747956527015,
+  "text": "0.897",
+  "source": "outputs/11_policy/dvs_weight_schemes.csv"
+ },
+ "dvs_guide_rho": {
+  "value": 0.039971580802469056,
+  "text": "0.040",
+  "source": "outputs/11_policy/dvs_weight_schemes.csv"
+ },
+ "dvs_guide_top10": {
+  "value": 0.10476190476190476,
+  "text": "10.5%",
+  "source": "outputs/11_policy/dvs_weight_schemes.csv (top-decile overlap)"
+ },
+ "dvs_guide_wired_rho": {
+  "value": 0.21422349722049597,
+  "text": "0.214",
+  "source": "outputs/11_policy/dvs_weight_schemes.csv"
+ },
+ "dvs_guide_wired_top10": {
+  "value": 0.1492063492063492,
+  "text": "14.9%",
+  "source": "outputs/11_policy/dvs_weight_schemes.csv (top-decile overlap)"
+ },
+ "dvs_cuyahoga": {
+  "value": 0.320547443590633,
+  "text": "0.321",
+  "source": "processed_data/analysis/county_scores.parquet"
+ },
+ "dvs_cuyahoga_rank": {
+  "value": 2478,
+  "text": "2,478",
+  "source": "processed_data/analysis/county_scores.parquet"
+ },
+ "n_robust": {
+  "value": 255,
+  "text": "255",
+  "source": "outputs/10_robustness/priority_robustness.csv"
+ },
+ "n_variants": {
+  "value": 16,
+  "text": "16",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "jac_hh_weighted": {
+  "value": 0.5108153078202995,
+  "text": "0.511",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "jac_f477": {
+  "value": 0.44575471698113206,
+  "text": "0.446",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "jac_socio": {
+  "value": 0.7280898876404495,
+  "text": "0.728",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "jac_imputation_min": {
+  "value": 0.981,
+  "text": "0.98",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "jac_pred_min": {
+  "value": 0.6794871794871795,
+  "text": "0.679",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "jac_pred_max": {
+  "value": 0.6837606837606838,
+  "text": "0.684",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "n_rule_missing": {
+  "value": 0,
+  "text": "0",
+  "source": "processed_data/analysis/analysis_base.parquet"
+ },
+ "n_likely": {
+  "value": 190,
+  "text": "190",
+  "source": "outputs/10_robustness/priority_robustness.csv"
+ },
+ "n_occasional": {
+  "value": 547,
+  "text": "547",
+  "source": "outputs/10_robustness/priority_robustness.csv"
+ },
+ "jac_pred_native": {
+  "value": 0.6837606837606838,
+  "text": "0.68",
+  "source": "outputs/10_robustness/priority_variants.csv"
+ },
+ "n_scenarios": {
+  "value": 12,
+  "text": "12",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "sens_max_dr2": {
+  "value": 0.015836670193971947,
+  "text": "0.016",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "sens_min_rho": {
+  "value": 0.9507692307692307,
+  "text": "0.951",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "sens_f477_rho": {
+  "value": 0.4666666666666667,
+  "text": "0.467",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "sens_r2_base": {
+  "value": 0.6331127237807701,
+  "text": "0.633",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "sens_r2_no_lowsample": {
+  "value": 0.648803052919696,
+  "text": "0.649",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "sens_r2_no_lowsample_same": {
+  "value": 0.6500321634531174,
+  "text": "0.650",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "f477_acs_rho": {
+  "value": 0.622,
+  "text": "0.622",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "f477_capture": {
+  "value": 0.266,
+  "text": "0.266",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "acs_capture": {
+  "value": 0.384,
+  "text": "0.384",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "ms_rank_added": {
+  "value": 3,
+  "text": "3",
+  "source": "outputs/10_robustness/sensitivity_summary.csv (top5 column)"
+ },
+ "n_missing_feature": {
+  "value": 14,
+  "text": "14",
+  "source": "processed_data/analysis/model_matrix.parquet + processed_data/analysis/feature_lists.json"
+ },
+ "within_county_adopt": {
+  "value": 0.6629286276467876,
+  "text": "66.3%",
+  "source": "outputs/10_robustness/aggregation_within_county_share.csv"
+ },
+ "within_county_noise_removed": {
+  "value": 0.505,
+  "text": "50.5%",
+  "source": "scripts/10_robustness/10_sensitivity.ipynb (saved output, cell 40)"
+ },
+ "n_tracts": {
+  "value": 83083,
+  "text": "83,083",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "tract_county_rank_rho": {
+  "value": 0.6428571428571429,
+  "text": "0.64",
+  "source": "outputs/10_robustness/aggregation_shap_tract_vs_county.csv"
+ },
+ "tract_r2": {
+  "value": 0.521,
+  "text": "0.521",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "tract_size_rho": {
+  "value": 0.141,
+  "text": "0.141",
+  "source": "scripts/10_robustness/10_sensitivity.ipynb (saved output, cell 40)"
+ },
+ "mixed_metro_n": {
+  "value": 775,
+  "text": "775",
+  "source": "outputs/10_robustness/bdc_urban_rural_gap.csv (metro, 10%+ rural units)"
+ },
+ "mixed_metro_gap": {
+  "value": 24.519999999999996,
+  "text": "24.5",
+  "source": "outputs/10_robustness/bdc_urban_rural_gap.csv"
+ },
+ "other_metro_gap": {
+  "value": 20.855,
+  "text": "20.9",
+  "source": "outputs/10_robustness/bdc_urban_rural_gap.csv"
+ },
+ "mixed_metro_gap_terr": {
+  "value": 19.36,
+  "text": "19.4",
+  "source": "outputs/10_robustness/bdc_urban_rural_gap.csv (Any Terrestrial)"
+ },
+ "other_metro_gap_terr": {
+  "value": 14.27,
+  "text": "14.3",
+  "source": "outputs/10_robustness/bdc_urban_rural_gap.csv (Any Terrestrial)"
+ },
+ "mixed_metro_diff": {
+  "value": 3.6649999999999956,
+  "text": "3.7",
+  "source": "outputs/10_robustness/bdc_urban_rural_gap.csv (difference of the two medians)"
+ },
+ "f477c_n": {
+  "value": 3064,
+  "text": "3,064",
+  "source": "outputs/10_robustness/f477_connection_rate.csv"
+ },
+ "f477c_capped": {
+  "value": 473,
+  "text": "473",
+  "source": "outputs/10_robustness/f477_connection_rate.csv (rate above 1, capped)"
+ },
+ "f477c_flagged": {
+  "value": 1506,
+  "text": "1,506",
+  "source": "outputs/10_robustness/f477_connection_rate.csv (rounding_flag)"
+ },
+ "f477c_rho": {
+  "value": 0.45731315009538365,
+  "text": "0.457",
+  "source": "outputs/10_robustness/f477_connection_rate.csv + processed_data/analysis/analysis_base.parquet"
+ },
+ "f477c_rho_unflagged": {
+  "value": 0.5766957086246122,
+  "text": "0.577",
+  "source": "outputs/10_robustness/f477_connection_rate.csv + processed_data/analysis/analysis_base.parquet"
+ },
+ "f477c_r2": {
+  "value": 0.2521352517398293,
+  "text": "0.252",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "f477c_shap_rho": {
+  "value": 0.401025641025641,
+  "text": "0.401",
+  "source": "outputs/10_robustness/sensitivity_summary.csv"
+ },
+ "cap_acs_on_acs": {
+  "value": 0.38258585588794913,
+  "text": "0.383",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_tier_on_acs": {
+  "value": 0.26262434288419595,
+  "text": "0.263",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_conn_on_acs": {
+  "value": 0.30431585362751845,
+  "text": "0.304",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_tier_on_tier": {
+  "value": 0.2665143132622635,
+  "text": "0.267",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_conn_on_conn": {
+  "value": 0.2807359156577822,
+  "text": "0.281",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_acs_on_conn": {
+  "value": 0.2580757517163055,
+  "text": "0.258",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_acs_on_tier": {
+  "value": 0.2504430915194089,
+  "text": "0.250",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (counties with connection data)"
+ },
+ "cap_tier_on_tier_unfl": {
+  "value": 0.22946511067019407,
+  "text": "0.229",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (without the rounding flag)"
+ },
+ "cap_acs_on_tier_unfl": {
+  "value": 0.2311206758234995,
+  "text": "0.231",
+  "source": "outputs/10_robustness/outcome_ranking_capture.csv (without the rounding flag)"
+ },
+ "n_acs_vintages": {
+  "value": 1,
+  "text": "one",
+  "source": "outputs/10_robustness/sensitivity_appendix.html"
+ },
+ "dis_dir_county": {
+  "value": 0.6063491500054673,
+  "text": "+0.61",
+  "source": "outputs/10_robustness/aggregation_shap_tract_vs_county.csv"
+ },
+ "dis_dir_tract": {
+  "value": -0.9285923596251003,
+  "text": "-0.93",
+  "source": "outputs/10_robustness/aggregation_shap_tract_vs_county.csv"
+ },
+ "dis_rank_county": {
+  "value": 8,
+  "text": "8",
+  "source": "outputs/10_robustness/aggregation_shap_tract_vs_county.csv"
+ },
+ "dis_rank_tract": {
+  "value": 4,
+  "text": "4",
+  "source": "outputs/10_robustness/aggregation_shap_tract_vs_county.csv"
+ },
+ "seed": {
+  "value": 467,
+  "text": "467",
+  "source": "config/analysis.yaml"
+ },
+ "cv_spatial_folds": {
+  "value": 5,
+  "text": "5",
+  "source": "config/analysis.yaml"
+ },
+ "cv_inner_folds": {
+  "value": 3,
+  "text": "3",
+  "source": "config/analysis.yaml"
+ },
+ "n_features": {
+  "value": 26,
+  "text": "26",
+  "source": "processed_data/analysis/feature_lists.json"
+ },
+ "n_reg_models": {
+  "value": 9,
+  "text": "9",
+  "source": "outputs/08_models/model_performance.csv"
+ },
+ "mat_r2": {
+  "value": 0.02,
+  "text": "0.02",
+  "source": "scripts/10_robustness/10_sensitivity.ipynb (MATERIAL in its code)"
+ },
+ "mat_rho": {
+  "value": 0.9,
+  "text": "0.90",
+  "source": "scripts/10_robustness/10_sensitivity.ipynb (MATERIAL in its code)"
+ },
+ "low_sample_cut": {
+  "value": 100,
+  "text": "100",
+  "source": "processed_data/analysis/analysis_base.parquet (ookla_low_sample equals tests < 100)"
+ },
+ "h5_jaccard_cut": {
+  "value": 0.7,
+  "text": "0.70",
+  "source": "scripts/12_report/12_report_figures.ipynb (threshold used for the H5 verdict)"
+ }
+}

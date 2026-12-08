@@ -1,0 +1,23 @@
+check,item,value
+cronbach_alpha,all four,0.6588690913051563
+cronbach_alpha,connectivity only,0.757641974259941
+cronbach_alpha,without svi,0.757641974259941
+cronbach_alpha,without adoption_deficit,0.4682897450301904
+cronbach_alpha,without availability_deficit,0.510186654913678
+cronbach_alpha,without speed_deficit,0.5724476084155021
+pca_share,PC1,0.5192265022486027
+pca_share,PC2,0.28266902766830765
+pca_loading_PC1,svi,0.21889584371127704
+pca_loading_PC1,adoption_deficit,0.5509228679484193
+pca_loading_PC1,availability_deficit,0.5812963419908949
+pca_loading_PC1,speed_deficit,0.5573716587389613
+external_spearman,ms_usage_2020,-0.7449285883894299
+convergent_spearman,acs_no_computer_rate,0.6872531829917388
+convergent_spearman,acs_cellular_only_rate,0.47523230242892733
+convergent_spearman,log_median_income,-0.7063700634826471
+convergent_spearman,acs_bachelors_plus,-0.6774246075130628
+external_spearman,f477_tier3_code,-0.7786286904260021
+leave_one_out_spearman,svi,0.9367571108733374
+leave_one_out_spearman,adoption_deficit,0.9562566465362646
+leave_one_out_spearman,availability_deficit,0.9502821827336717
+leave_one_out_spearman,speed_deficit,0.9452697812177699

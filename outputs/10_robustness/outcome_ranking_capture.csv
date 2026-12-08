@@ -1,0 +1,7 @@
+counties,n_counties,ranking_trained_on,capture_acs_gap,capture_f477_tier_gap,capture_f477_conn_gap
+counties with connection data,3064,ACS adoption,0.38258585588794913,0.2504430915194089,0.2580757517163055
+counties with connection data,3064,Form 477 tier-3 code,0.26262434288419595,0.2665143132622635,0.2646975853393304
+counties with connection data,3064,Form 477 connections per household,0.30431585362751845,0.26240657371694515,0.2807359156577822
+without the rounding flag,1558,ACS adoption,0.36179736191556605,0.2311206758234995,0.22106429957652143
+without the rounding flag,1558,Form 477 tier-3 code,0.26543036605245274,0.22946511067019407,0.22134324882558706
+without the rounding flag,1558,Form 477 connections per household,0.2919250847419524,0.23065350365195775,0.23485196821558674

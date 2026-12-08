@@ -1,0 +1,9 @@
+scheme,kind,counties_scored,spearman_vs_baseline,top10_overlap
+baseline: equal weights,weighting of the four components,3144,1.0,1.0
+"two pillars (SVI 50%, connectivity 50%)",weighting of the four components,3144,0.8968747956527015,0.7682539682539683
+adoption double weight,weighting of the four components,3144,0.985176307610435,0.9015873015873016
+PCA PC1 weights,weighting of the four components,3144,0.9773619228912287,0.834920634920635
+without Ookla speed,weighting of the four components,3144,0.9451362090788327,0.780952380952381
+"geometric mean, equal weights",weighting of the four components,3144,0.9552781425173599,0.946031746031746
+course guide: z(SVI overall) + z(broadband_gap),different index (course guide definition),3135,0.039971580802469056,0.10476190476190476
+course guide with the wired gap: z(SVI overall) + z(broadband_gap_wired),different index (course guide definition),3135,0.21422349722049597,0.1492063492063492

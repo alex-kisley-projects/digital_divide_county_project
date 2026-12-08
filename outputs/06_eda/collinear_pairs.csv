@@ -1,0 +1,6 @@
+var_a,var_b,rho,kind,both_features
+svi_minority,acs_white_nh,-1.0,feature-feature,True
+fcc_avail_25_3,fcc_avail_100_20,0.939,outcome-outcome,True
+svi_overall,svi_socioeconomic,0.9214,feature-feature,True
+fcc_avail_25_3,broadband_gap,0.8776,outcome-outcome,False
+fcc_avail_100_20,broadband_gap,0.8151,outcome-outcome,False

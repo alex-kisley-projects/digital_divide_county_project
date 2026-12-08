@@ -1,0 +1,17 @@
+variant,n_priority,shared_with_baseline,jaccard_vs_baseline,overlap_coef_vs_baseline
+tercile (worst 33%) | SVI overall | unweighted,554,367,0.6624548736462094,1.0
+tercile (worst 33%) | SVI overall | household-weighted,699,367,0.525035765379113,1.0
+tercile (worst 33%) | SVI socioeconomic theme | unweighted,601,352,0.5714285714285714,0.9591280653950953
+tercile (worst 33%) | SVI socioeconomic theme | household-weighted,870,346,0.388327721661055,0.9427792915531336
+quartile (worst 25%) | SVI overall | unweighted,367,367,1.0,1.0
+quartile (worst 25%) | SVI overall | household-weighted,541,307,0.5108153078202995,0.8365122615803815
+quartile (worst 25%) | SVI socioeconomic theme | unweighted,402,324,0.7280898876404495,0.8828337874659401
+quartile (worst 25%) | SVI socioeconomic theme | household-weighted,614,306,0.4533333333333333,0.8337874659400545
+quintile (worst 20%) | SVI overall | unweighted,269,269,0.7329700272479565,1.0
+quintile (worst 20%) | SVI overall | household-weighted,444,272,0.5046382189239332,0.7411444141689373
+quintile (worst 20%) | SVI socioeconomic theme | unweighted,298,258,0.6339066339066339,0.8657718120805369
+quintile (worst 20%) | SVI socioeconomic theme | household-weighted,506,276,0.4623115577889447,0.7520435967302452
+quartile | predicted adoption (native NaN) | unweighted,421,320,0.6837606837606838,0.8719346049046321
+quartile | predicted adoption (median) | unweighted,421,319,0.6801705756929638,0.8692098092643051
+quartile | predicted adoption (MICE) | unweighted,419,318,0.6794871794871795,0.8664850136239782
+quartile | Form 477 tier-3 code <= 2 | unweighted,246,189,0.44575471698113206,0.7682926829268293

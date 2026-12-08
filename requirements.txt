@@ -1,0 +1,37 @@
+# Pinned versions read from the project .venv (Python 3.13.17) with importlib.metadata on 2026-11-29.
+# Only the packages the project's notebooks and scripts import are pinned (not a full pip freeze).
+# requirements-lock.txt is the full pip freeze of the same .venv (dependencies included) for an exact rebuild.
+
+# Downloads and data handling
+ipykernel==7.4.0
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+python-dotenv==1.2.4
+requests==2.34.2
+pyyaml==6.0.4
+
+# Spatial data
+geopandas==1.2.0
+pyogrio==0.13.0
+shapely==2.2.0
+pyproj==3.8.0
+libpysal==4.15.1
+esda==2.10.0
+mapclassify==2.11.0
+
+# Statistics and machine learning
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+scikit-posthocs==0.18.0
+lightgbm==4.7.0
+shap==0.54.1
+joblib==1.6.0
+
+# Figures
+matplotlib==3.11.2
+
+# Running notebooks end to end (scripts/run_analysis.py)
+nbclient==0.11.0
+nbformat==5.11.1

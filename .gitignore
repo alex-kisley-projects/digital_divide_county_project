@@ -1,0 +1,39 @@
+# Secrets: the Census API key lives here. Never commit it.
+.env
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw data is too big for git (1.2 GB; Ookla alone is 350 MB) and is re-creatable
+# from scripts/01_download/. Keep the folders and the manifest (URL, date, size and
+# SHA-256 of every raw file).
+raw_data/**
+!raw_data/**/
+!raw_data/download_manifest.csv
+!raw_data/**/.gitkeep
+# One small raw file is kept so the analysis (steps 06a-12) runs from a fresh clone:
+# the FCC BDC county summary (6 MB), which step 10 reads for the urban-rural availability gap.
+# It is a browser download from the FCC site, so it cannot be re-fetched by script.
+!raw_data/fcc/bdc_us_fixed_broadband_summary_by_geography_D22_02may2025.zip
+
+# Processed data is re-created by the pipeline. Two small deliverables are kept:
+# the analysis-ready dataset and the county scores (composite index, priority tiers).
+# The tract-level ACS cache (5.6 MB) is kept too: step 10 builds it from the 0.6 GB raw
+# ACS summary files and reads the cache when those files are absent.
+# The county map file (county_digital_divide_geo.parquet, 125 MB) is too big for git;
+# scripts/04_merge/build_geometry.py rebuilds it from the public TIGER zip.
+processed_data/**
+!processed_data/**/
+!processed_data/**/.gitkeep
+!processed_data/final/county_digital_divide.parquet
+!processed_data/analysis/county_scores.parquet
+!processed_data/analysis/tract_acs.parquet
+
+# Executed notebook copies from run_analysis.py (duplicates of scripts/)
+outputs/executed_notebooks/
+
+# Partial downloads
+*.part

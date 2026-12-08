@@ -1,0 +1,25 @@
+outcome,stratum,rho,lo,hi,n,supports_h1
+adoption_rate,all counties,-0.3755,-0.4051,-0.345,3144,True
+adoption_rate,metro,-0.3283,-0.3809,-0.2777,1186,True
+adoption_rate,nonmetro_adjacent,-0.4699,-0.5167,-0.424,1046,True
+adoption_rate,nonmetro_remote,-0.399,-0.456,-0.343,912,True
+fcc_avail_25_3,all counties,-0.1107,-0.148,-0.0756,3135,False
+fcc_avail_25_3,metro,0.072,0.0181,0.1275,1179,False
+fcc_avail_25_3,nonmetro_adjacent,-0.1565,-0.2124,-0.0983,1044,False
+fcc_avail_25_3,nonmetro_remote,-0.1726,-0.234,-0.1114,912,False
+fcc_avail_100_20,all counties,-0.0917,-0.1248,-0.0564,3135,False
+fcc_avail_100_20,metro,0.0887,0.0293,0.1445,1179,False
+fcc_avail_100_20,nonmetro_adjacent,-0.1569,-0.2148,-0.0973,1044,False
+fcc_avail_100_20,nonmetro_remote,-0.13,-0.192,-0.0683,912,False
+ookla_dl_mbps,all counties,0.0431,0.0075,0.0786,3140,False
+ookla_dl_mbps,metro,0.1239,0.0701,0.1798,1186,False
+ookla_dl_mbps,nonmetro_adjacent,0.0018,-0.0561,0.0625,1045,False
+ookla_dl_mbps,nonmetro_remote,0.1212,0.0583,0.1848,909,False
+broadband_gap,all counties,0.059,0.0231,0.095,3135,False
+broadband_gap,metro,0.2706,0.216,0.3263,1179,False
+broadband_gap,nonmetro_adjacent,0.0086,-0.0506,0.0737,1044,False
+broadband_gap,nonmetro_remote,-0.014,-0.0791,0.0515,912,False
+ms_usage_2020,all counties,-0.1415,-0.1767,-0.1064,3122,False
+ms_usage_2020,metro,-0.0101,-0.071,0.0488,1176,False
+ms_usage_2020,nonmetro_adjacent,-0.2017,-0.2541,-0.146,1039,False
+ms_usage_2020,nonmetro_remote,-0.2027,-0.2647,-0.141,907,False

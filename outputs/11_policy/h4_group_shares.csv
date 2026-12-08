@@ -1,0 +1,4 @@
+group,counties,households,hh_no_bb,people_no_bb,pop,share_of_counties,share_of_households,share_of_divide,share_of_people_divide,no_broadband_rate,enrichment,share_of_divide_ci_low,share_of_divide_ci_high,enrichment_ci_low,enrichment_ci_high
+priority counties (rule),367,3274323,898007.0,2470038.3669,8956013,0.1167,0.026,0.0613,0.0643,0.2743,2.3535,0.053,0.0699,2.2662,2.4473
+all other counties,2777,122462030,13754432.0,35933599.8168,322141580,0.8833,0.974,0.9387,0.9357,0.1123,0.9638,,,,
+top 367 counties by unconnected households,367,85418108,8862456.0,23360431.5269,226121014,0.1167,0.6793,0.6048,0.6083,0.1038,0.8903,,,,
